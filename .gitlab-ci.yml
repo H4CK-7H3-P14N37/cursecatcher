@@ -9,7 +9,9 @@ variables:
 
 run_cursecatcher:
   stage: run
-  image: ubuntu:26.04
+  image:
+    name: ubuntu:26.04
+    pull_policy: if-not-present
 
   rules:
     # Create pipelines for scheduled runs
